@@ -124,5 +124,47 @@
     "time": 104.92,
     "score": 9530,
     "bot": true
+  },
+  {
+    "playerName": "Рыжий Чемпион",
+    "tour": 4,
+    "time": 91.26,
+    "score": 11550,
+    "bot": true
+  },
+  {
+    "playerName": "Турбо-Ус",
+    "tour": 4,
+    "time": 96.82,
+    "score": 10960,
+    "bot": true
+  },
+  {
+    "playerName": "Санта-Ус",
+    "tour": 4,
+    "time": 115.31,
+    "score": 7500,
+    "bot": true
+  },
+  {
+    "playerName": "Шеф-Таракан",
+    "tour": 4,
+    "time": 107.56,
+    "score": 9100,
+    "bot": true
+  },
+  {
+    "playerName": "Киборг-Ус",
+    "tour": 4,
+    "time": 99.12,
+    "score": 10120,
+    "bot": true
+  },
+  {
+    "playerName": "Космо-Ус",
+    "tour": 4,
+    "time": 111.32,
+    "score": 8650,
+    "bot": true
   }
 ]
